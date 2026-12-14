@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오 | 결과를 만드는 지원자</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap">
+<style>
+  /* 색상: 여기 값만 바꾸면 모든 페이지에 반영됩니다 */
+  :root {
+    --bg: #f3f6fd;
+    --blob: #d3edfa;
+    --navy: #2956a7;
+    --shadow: #4770b2;
+    --green: #1aad62;
+    --fe: #1288d1;
+    --be: #3f3a93;
+    --db: #7b439c;
+    --arrow: #e0141e;
+    --frame: #2a6cc4;
+    --client: #e8540f;
+    --pink: #e71873;
+    --blue: #0e6eb8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e6ebf3; font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif; color: #111; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 24px 16px 48px; display: grid; gap: 24px; }
+  .top { text-align: center; }
+  .top a { display: inline-block; padding: 12px 28px; border: 2px solid #333; border-radius: 100px; background: #f5f5f5;
+           color: #26a7e1; font-size: 22px; font-weight: 700; text-decoration: none; }
+  .top a img { width: 18px; height: 18px; vertical-align: -1px; margin-left: 6px; }
+  .slide { background: var(--bg); border-radius: 8px; overflow: hidden; box-shadow: 0 2px 10px rgba(20, 40, 80, .12); }
+  svg { display: block; width: 100%; height: auto; }
+  text { dominant-baseline: auto; }
+  .title { font-size: 92px; font-weight: 800; letter-spacing: -2px; }
+  .title.navy { fill: var(--navy); font-weight: 900; }
+  .hero { fill: var(--navy); font-size: 158px; font-weight: 900; letter-spacing: -4px; }
+  .hero-sub { fill: #fff; font-size: 92px; font-weight: 900; text-anchor: middle; }
+  .name { fill: var(--navy); font-size: 170px; font-weight: 900; text-anchor: middle; letter-spacing: 12px; }
+  .label { font-size: 29px; font-weight: 500; text-anchor: middle; dominant-baseline: central; }
+  .etc { font-size: 28px; text-anchor: middle; dominant-baseline: central; }
+  .frame { fill: none; stroke: var(--navy); stroke-width: 2.5; }
+  .uline { stroke: var(--navy); stroke-width: 2.5; }
+  .proj { font-size: 46px; font-weight: 800; letter-spacing: -1.5px; }
+  .proj-sub { font-size: 32px; letter-spacing: -0.5px; }
+  .mid { font-size: 29px; text-anchor: middle; dominant-baseline: central; }
+  .mid.big { font-size: 32px; }
+  .small { font-size: 26px; text-anchor: middle; dominant-baseline: central; }
+  .pill { fill: var(--bg); stroke: #111; stroke-width: 2.5; }
+  .pk, .bl { fill: none; stroke-width: 2.5; }
+  .pk { stroke: var(--pink); marker-end: url(#head-pk); }
+  .bl { stroke: var(--blue); marker-end: url(#head-bl); }
+  .nohead { marker-end: none; }
+  .closing { font-size: 104px; font-weight: 900; letter-spacing: -3px; text-anchor: middle; }
+  .thanks { fill: var(--navy); font-family: "Caveat", cursive; font-size: 52px; text-anchor: middle; }
+  /* 공통 인프라 구성 */
+  .box text { fill: #fff; font-size: 26px; font-weight: 400; text-anchor: middle; dominant-baseline: central; }
+  .client { fill: var(--client); font-size: 30px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  .link { stroke: var(--arrow); stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+</style>
+</head>
+<body>
+<!-- 모든 페이지가 함께 쓰는 배경 · 화살표 모양 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--arrow)"/></marker>
+    <marker id="head-pk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--pink)"/></marker>
+    <marker id="head-bl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--blue)"/></marker>
+    <symbol id="bg" viewBox="0 0 1754 1240">
+      <rect width="1754" height="1240" fill="var(--bg)"/>
+      <path d="M0,0 H780 C700,120 520,260 300,280 C170,292 70,300 0,300 Z" fill="var(--blob)"/>
+      <path d="M0,1040 C200,1080 520,1060 640,1160 C670,1190 680,1220 680,1240 H0 Z" fill="var(--blob)"/>
+      <path d="M1160,1240 C1260,1170 1500,1150 1754,960 V1240 Z" fill="var(--blob)"/>
+    </symbol>
+  </defs>
+</svg>
+<main class="wrap">
+<div class="top"><a href="https://jung011.github.io/Career-Summary/">경력기술서<img src="portfolio_Image/image-7.png" alt=""></a></div>
+
+<!-- ===== 1. 표지 ===== -->
+<section class="slide" aria-label="표지">
+<svg viewBox="0 0 1754 1240" role="img" aria-label="표지">
+  <use href="#bg"/>
+  <image href="portfolio_Image/phone.png" x="1222" y="115" width="410" height="80"><title>연락처</title></image>
+  <text class="hero" x="232" y="412">결과를 만드는</text>
+  <text class="hero" x="232" y="598">지원자</text>
+  <polygon points="773,494 1528,494 1480,700 712,700" fill="var(--shadow)"/>
+  <polygon points="755,476 1510,476 1462,682 694,682" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text class="name" x="1102" y="648">정 성 훈</text>
+  <rect x="1139" y="723" width="339" height="115" fill="var(--navy)"/>
+  <text class="hero-sub" x="1340" y="812">입니다</text>
+  <rect x="113" y="880" width="260" height="308" class="frame"/><text class="label" x="243.0" y="917">DevTools</text><line x1="181.0" y1="948" x2="305.0" y2="948" class="uline"/>
+  <rect x="384" y="880" width="184" height="308" class="frame"/><text class="label" x="476.0" y="917">DataBase</text><line x1="414.0" y1="948" x2="538.0" y2="948" class="uline"/>
+  <rect x="591" y="880" width="140" height="308" class="frame"/><text class="label" x="661.0" y="917">CI/CD</text><line x1="609.0" y1="948" x2="713.0" y2="948" class="uline"/>
+  <rect x="754" y="880" width="141" height="308" class="frame"/><text class="label" x="824.5" y="917">TEST</text><line x1="772.0" y1="948" x2="877.0" y2="948" class="uline"/>
+  <rect x="918" y="880" width="183" height="308" class="frame"/><text class="label" x="1009.5" y="917">AWS</text><line x1="947.5" y1="948" x2="1071.5" y2="948" class="uline"/>
+  <rect x="1124" y="880" width="201" height="308" class="frame"/><text class="label" x="1224.5" y="917">ETC</text><line x1="1162.5" y1="948" x2="1286.5" y2="948" class="uline"/>
+  <rect x="1348" y="880" width="141" height="308" class="frame"/><text class="label" x="1418.5" y="917">DevOps</text><line x1="1366.0" y1="948" x2="1471.0" y2="948" class="uline"/>
+  <rect x="1511" y="880" width="141" height="308" class="frame"/><text class="label" x="1581.5" y="917">Monitoring</text><line x1="1529.0" y1="948" x2="1634.0" y2="948" class="uline"/>
+  <image href="portfolio_Image/icons/react.png" x="149" y="973" width="59" height="59"><title>react</title></image>
+  <image href="portfolio_Image/icons/typescript.png" x="214" y="973" width="59" height="59"><title>typescript</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="278" y="973" width="59" height="59"><title>spring</title></image>
+  <image href="portfolio_Image/icons/nginx.png" x="149" y="1038" width="59" height="59"><title>nginx</title></image>
+  <image href="portfolio_Image/icons/gradle.png" x="214" y="1038" width="59" height="59"><title>gradle</title></image>
+  <image href="portfolio_Image/icons/jwt.png" x="278" y="1038" width="59" height="59"><title>jwt</title></image>
+  <image href="portfolio_Image/icons/fastapi.png" x="149" y="1103" width="59" height="59"><title>fastapi</title></image>
+  <image href="portfolio_Image/icons/nest.png" x="214" y="1103" width="59" height="59"><title>nest</title></image>
+  <image href="portfolio_Image/icons/django.png" x="278" y="1103" width="59" height="59"><title>django</title></image>
+  <image href="portfolio_Image/icons/elasticsearch.png" x="414" y="973" width="59" height="59"><title>elasticsearch</title></image>
+  <image href="portfolio_Image/icons/redis.png" x="479" y="973" width="59" height="59"><title>redis</title></image>
+  <image href="portfolio_Image/icons/mysql.png" x="414" y="1038" width="59" height="59"><title>mysql</title></image>
+  <image href="portfolio_Image/icons/mongodb.png" x="479" y="1038" width="59" height="59"><title>mongodb</title></image>
+  <image href="portfolio_Image/icons/kafka.png" x="446" y="1103" width="59" height="59"><title>kafka</title></image>
+  <image href="portfolio_Image/icons/docker.png" x="631" y="973" width="59" height="59"><title>docker</title></image>
+  <image href="portfolio_Image/icons/github-actions.png" x="631" y="1038" width="59" height="59"><title>github-actions</title></image>
+  <image href="portfolio_Image/icons/argocd.png" x="631" y="1103" width="59" height="59"><title>argocd</title></image>
+  <image href="portfolio_Image/icons/swagger.png" x="795" y="973" width="59" height="59"><title>swagger</title></image>
+  <image href="portfolio_Image/icons/locust.png" x="795" y="1038" width="59" height="59"><title>locust</title></image>
+  <image href="portfolio_Image/icons/postman.png" x="795" y="1103" width="59" height="59"><title>postman</title></image>
+  <image href="portfolio_Image/icons/aws-s3.png" x="948" y="973" width="59" height="59"><title>aws-s3</title></image>
+  <image href="portfolio_Image/icons/aws-ec2.png" x="1012" y="973" width="59" height="59"><title>aws-ec2</title></image>
+  <image href="portfolio_Image/icons/aws-rds.png" x="948" y="1038" width="59" height="59"><title>aws-rds</title></image>
+  <image href="portfolio_Image/icons/aws-eks.png" x="1012" y="1038" width="59" height="59"><title>aws-eks</title></image>
+  <image href="portfolio_Image/icons/k8s.png" x="1389" y="973" width="59" height="59"><title>k8s</title></image>
+  <image href="portfolio_Image/icons/helm.png" x="1389" y="1038" width="59" height="59"><title>helm</title></image>
+  <image href="portfolio_Image/icons/terraform.png" x="1389" y="1103" width="59" height="59"><title>terraform</title></image>
+  <image href="portfolio_Image/icons/grafana.png" x="1553" y="973" width="59" height="59"><title>grafana</title></image>
+  <image href="portfolio_Image/icons/prometheus.png" x="1553" y="1038" width="59" height="59"><title>prometheus</title></image>
+  <text class="etc" x="1224" y="1003">SIL 4</text>
+  <text class="etc" x="1224" y="1034">International</text>
+  <text class="etc" x="1224" y="1064">Certification</text>
+</svg>
+</section>
+
+<!-- ===== 2. 프로젝트 목차 ===== -->
+<section class="slide" aria-label="프로젝트 목차">
+<svg viewBox="0 0 1754 1240" role="img" aria-label="프로젝트 목차">
+  <use href="#bg"/>
+  <rect x="0" y="145" width="63" height="190" fill="var(--navy)"/>
+  <text class="title navy" x="118" y="225">프로젝트</text>
+  <text class="title navy" x="118" y="338">목차</text>
+  <text class="proj" x="220" y="527">나만의 맛집 다이어리 프로젝트</text>
+  <text class="proj-sub" x="220" y="580">기억하고 싶은 맛집을 기록하는 서비스</text>
+  <rect x="813" y="489" width="270" height="230" class="frame"/><text class="label" x="948.0" y="520">DevTools</text><line x1="874.0" y1="549" x2="1022.0" y2="549" class="uline"/>
+  <rect x="1160" y="489" width="270" height="230" class="frame"/><text class="label" x="1295.0" y="526">DataBase</text><line x1="1221.0" y1="556" x2="1369.0" y2="556" class="uline"/>
+  <image href="portfolio_Image/icons/react.png" x="854" y="564" width="59" height="59"><title>react</title></image>
+  <image href="portfolio_Image/icons/typescript.png" x="919" y="564" width="59" height="59"><title>typescript</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="984" y="564" width="59" height="59"><title>spring</title></image>
+  <image href="portfolio_Image/icons/gradle.png" x="854" y="629" width="59" height="59"><title>gradle</title></image>
+  <image href="portfolio_Image/icons/jwt.png" x="919" y="629" width="59" height="59"><title>jwt</title></image>
+  <image href="portfolio_Image/icons/fastapi.png" x="984" y="629" width="59" height="59"><title>fastapi</title></image>
+  <image href="portfolio_Image/icons/elasticsearch.png" x="1201" y="571" width="59" height="59"><title>elasticsearch</title></image>
+  <image href="portfolio_Image/icons/redis.png" x="1266" y="571" width="59" height="59"><title>redis</title></image>
+  <image href="portfolio_Image/icons/mysql.png" x="1331" y="571" width="59" height="59"><title>mysql</title></image>
+  <image href="portfolio_Image/icons/mongodb.png" x="1233" y="636" width="59" height="59"><title>mongodb</title></image>
+  <image href="portfolio_Image/icons/kafka.png" x="1299" y="636" width="59" height="59"><title>kafka</title></image>
+  <text class="proj" x="220" y="880">MY PAY 프로젝트</text>
+  <text class="proj-sub" x="220" y="930">결제 서비스</text>
+  <rect x="611" y="843" width="270" height="155" class="frame"/><text class="label" x="746.0" y="874">DevTools</text><line x1="672.0" y1="904" x2="820.0" y2="904" class="uline"/>
+  <rect x="928" y="843" width="270" height="155" class="frame"/><text class="label" x="1063.0" y="874">DataBase</text><line x1="989.0" y1="904" x2="1137.0" y2="904" class="uline"/>
+  <rect x="1244" y="843" width="270" height="155" class="frame"/><text class="label" x="1379.0" y="874">ETC</text><line x1="1305.0" y1="904" x2="1453.0" y2="904" class="uline"/>
+  <image href="portfolio_Image/icons/nest.png" x="715" y="923" width="59" height="59"><title>nest</title></image>
+  <image href="portfolio_Image/icons/mysql.png" x="1000" y="923" width="59" height="59"><title>mysql</title></image>
+  <image href="portfolio_Image/icons/mongodb.png" x="1067" y="923" width="59" height="59"><title>mongodb</title></image>
+  <image href="portfolio_Image/icons/grpc.png" x="1350" y="923" width="59" height="59"><title>grpc</title></image>
+</svg>
+</section>
+
+<!-- ===== 3. 공통 인프라 구성 ===== -->
+<section class="slide" aria-label="공통 인프라 구성">
+<svg viewBox="0 0 1754 1240" role="img" aria-label="공통 인프라 구성">
+  <use href="#bg"/>
+  <!-- 제목 -->
+  <rect x="0" y="145" width="63" height="77" fill="var(--navy)"/>
+  <text class="title" x="118" y="222">공통 인프라 구성</text>
+
+  <!-- CI/CD 아이콘 -->
+  <image href="portfolio_Image/icons/github-actions.png" x="695" y="270" width="89" height="88"/>
+  <image href="portfolio_Image/icons/ecr.png" x="1034" y="270" width="89" height="88"/>
+  <image href="portfolio_Image/icons/helm.png" x="831" y="480" width="89" height="88"/>
+  <image href="portfolio_Image/icons/argocd.png" x="1103" y="480" width="88" height="88"/>
+  <image href="portfolio_Image/icons/k8s.png" x="1375" y="480" width="89" height="88"/>
+
+  <!-- CI/CD 흐름 -->
+  <g class="box">
+    <rect x="299" y="359" width="228" height="88" rx="8" fill="var(--green)"/><text x="413" y="403">Code Commit</text>
+    <rect x="648" y="359" width="183" height="88" rx="8" fill="var(--green)"/><text x="739.5" y="403">Git Action</text>
+    <rect x="987" y="359" width="183" height="88" rx="8" fill="var(--green)"/><text x="1078.5" y="403">ECR</text>
+    <rect x="784" y="570" width="183" height="88" rx="8" fill="var(--green)"/><text x="875.5" y="614">Helm Chart</text>
+    <rect x="1056" y="570" width="183" height="88" rx="8" fill="var(--green)"/><text x="1147.5" y="614">Argo CD</text>
+    <rect x="1328" y="570" width="183" height="88" rx="8" fill="var(--green)"/><text x="1419.5" y="614">k8s</text>
+  </g>
+  <path class="link" d="M527,403 H646"/>
+  <path class="link" d="M831,403 H985"/>
+  <path class="link" d="M1170,403 H1419 V478"/>
+  <path class="link" d="M735,447 V613 H782"/>
+  <path class="link" d="M967,613 H1054"/>
+  <path class="link" d="M1239,613 H1326"/>
+  <path class="link" d="M1424,658 V686 H412 V720"/>
+
+  <!-- 클러스터 영역 -->
+  <rect x="299" y="766" width="1213" height="407" fill="none" stroke="var(--frame)" stroke-width="2.5"/>
+
+  <!-- 클라이언트 -->
+  <circle cx="180" cy="935" r="91" fill="none" stroke="var(--client)" stroke-width="5"/>
+  <text class="client" x="180" y="935">클라이언트</text>
+  <path class="link" d="M272,935 H329"/>
+
+  <g class="box">
+    <rect x="339" y="722" width="147" height="88" rx="6" fill="var(--navy)"/>
+    <text x="412.5" y="752">Name</text><text x="412.5" y="780">Space</text>
+
+    <rect x="339" y="838" width="147" height="196" rx="6" fill="var(--navy)"/>
+    <text x="412.5" y="936">Ingress</text>
+
+    <!-- Front-end -->
+    <rect x="533" y="838" width="147" height="88" rx="6" fill="var(--fe)"/><text x="606.5" y="868">Front-end</text><text x="606.5" y="896">Service</text>
+    <rect x="727" y="838" width="147" height="88" rx="6" fill="var(--fe)"/><text x="800.5" y="868">Front-end</text><text x="800.5" y="896">Pod</text>
+    <rect x="921" y="838" width="164" height="88" rx="6" fill="var(--fe)"/><text x="1003" y="868">Front-end</text><text x="1003" y="896">Replica set</text>
+    <rect x="1133" y="838" width="177" height="88" rx="6" fill="var(--fe)"/><text x="1221.5" y="868">Front-end</text><text x="1221.5" y="896">Deployment</text>
+
+    <!-- Back-end -->
+    <rect x="533" y="946" width="147" height="88" rx="6" fill="var(--be)"/><text x="606.5" y="976">Back-end</text><text x="606.5" y="1004">Service</text>
+    <rect x="727" y="946" width="147" height="88" rx="6" fill="var(--be)"/><text x="800.5" y="976">Back-end</text><text x="800.5" y="1004">Pod</text>
+    <rect x="921" y="946" width="164" height="88" rx="6" fill="var(--be)"/><text x="1003" y="976">Back-end</text><text x="1003" y="1004">Replica set</text>
+    <rect x="1133" y="946" width="177" height="88" rx="6" fill="var(--be)"/><text x="1221.5" y="976">Back-end</text><text x="1221.5" y="1004">Deployment</text>
+
+    <!-- DataBase -->
+    <rect x="533" y="1055" width="147" height="88" rx="6" fill="var(--db)"/><text x="606.5" y="1085">DataBase</text><text x="606.5" y="1113">Service</text>
+    <rect x="727" y="1055" width="147" height="88" rx="6" fill="var(--db)"/><text x="800.5" y="1085">DataBase</text><text x="800.5" y="1113">Pod</text>
+    <rect x="921" y="1055" width="164" height="88" rx="6" fill="var(--db)"/><text x="1003" y="1085">DataBase</text><text x="1003" y="1113">Replica set</text>
+    <rect x="1133" y="1055" width="177" height="88" rx="6" fill="var(--db)"/><text x="1221.5" y="1085">DataBase</text><text x="1221.5" y="1113">Deployment</text>
+    <rect x="1357" y="1055" width="126" height="88" rx="6" fill="var(--db)"/><text x="1420" y="1099">PVC</text>
+    <rect x="1540" y="1055" width="126" height="88" rx="6" fill="var(--navy)"/><text x="1603" y="1099">PV</text>
+  </g>
+
+  <!-- 클러스터 내부 화살표 -->
+  <path class="link" d="M486,881 H531"/>
+  <path class="link" d="M486,990 H531"/>
+  <path class="link" d="M680,882 H725"/>
+  <path class="link" d="M680,990 H725"/>
+  <path class="link" d="M680,1099 H725"/>
+  <path class="link" d="M921,882 H876"/>
+  <path class="link" d="M921,990 H876"/>
+  <path class="link" d="M921,1099 H876"/>
+  <path class="link" d="M1133,882 H1087"/>
+  <path class="link" d="M1133,990 H1087"/>
+  <path class="link" d="M1133,1099 H1087"/>
+  <path class="link" d="M1310,1099 H1355"/>
+  <path class="link" d="M1483,1099 H1538"/>
+</svg>
+</section>
+
+<!-- ===== 4. 나만의 맛집 다이어리 시스템 구성 ===== -->
+<section class="slide" aria-label="나만의 맛집 다이어리 시스템 구성">
+<svg viewBox="0 0 1754 1240" role="img" aria-label="나만의 맛집 다이어리 시스템 구성">
+  <use href="#bg"/>
+  <rect x="0" y="145" width="63" height="77" fill="var(--navy)"/>
+  <text class="title" x="118" y="222">(나만의 맛집 다이어리) 시스템 구성</text>
+  <circle cx="771" cy="375" r="81" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid" x="771" y="375">클라이언트</text>
+  <path class="bl" d="M638,383 H198 V658"/>
+  <path class="bl nohead" d="M198,858 V904 M134,904 H262"/>
+  <path class="bl" d="M134,904 V948"/><path class="bl" d="M262,904 V948"/>
+  <path class="bl" d="M1094,810 H1129"/><path class="bl" d="M1231,810 H1266"/>
+  <path class="bl" d="M1595,812 H1637 V916"/>
+  <path class="pk nohead" d="M489,548 H1523 M489,548 V660 M1044,548 V660 M1317,548 V569 M1523,548 V660"/>
+  <path class="pk" d="M771,610 V480"/>
+  <path class="pk" d="M543,933 V889"/><path class="pk" d="M1044,933 V889"/>
+  <path class="pk" d="M262,1075 V1121 H1044 V1075"/><path class="pk" d="M438,1121 V889"/>
+  <path class="pk" d="M134,1080 V1160 H1427 V818 H1473"/>
+  <path class="pk" d="M1637,1047 V1087 H1524 V889"/>
+  <rect x="1590" y="848" width="96" height="36" fill="var(--bg)"/><text class="small" x="1637" y="866">검색로그</text>
+  <rect x="1462" y="970" width="124" height="38" fill="var(--bg)"/><text class="small" x="1523" y="989">연관검색어</text>
+  <text class="mid" x="771" y="651">Token</text>
+  <rect x="68" y="688" width="259" height="53" rx="26.5" class="pill"/><text class="mid" x="197.5" y="715">게시물 작성/수정</text>
+  <rect x="398" y="688" width="184" height="53" rx="26.5" class="pill"/><text class="mid" x="490.0" y="715">메인 페이지</text>
+  <rect x="653" y="688" width="236" height="53" rx="26.5" class="pill"/><text class="mid" x="771.0" y="715">로그인 페이지</text>
+  <rect x="953" y="688" width="183" height="53" rx="26.5" class="pill"/><text class="mid" x="1044.5" y="715">게시물 상세</text>
+  <rect x="1232" y="688" width="169" height="53" rx="26.5" class="pill"/><text class="mid" x="1316.5" y="715">댓글알림</text>
+  <rect x="1433" y="688" width="183" height="53" rx="26.5" class="pill"/><text class="mid" x="1524.5" y="715">게시물 검색</text>
+  <image href="portfolio_Image/icons/gmail.png" x="1270" y="569" width="95" height="95"><title>gmail</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="150" y="763" width="95" height="95"><title>spring</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="390" y="763" width="95" height="95"><title>spring</title></image>
+  <image href="portfolio_Image/icons/fastapi.png" x="495" y="763" width="95" height="95"><title>fastapi</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="671" y="763" width="95" height="95"><title>spring</title></image>
+  <image href="portfolio_Image/icons/jwt.png" x="776" y="763" width="95" height="95"><title>jwt</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="997" y="763" width="95" height="95"><title>spring</title></image>
+  <image href="portfolio_Image/icons/kafka.png" x="1133" y="763" width="95" height="95"><title>kafka</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="1270" y="763" width="95" height="95"><title>spring</title></image>
+  <image href="portfolio_Image/icons/spring.png" x="1477" y="763" width="95" height="95"><title>spring</title></image>
+  <image href="portfolio_Image/icons/mongodb.png" x="1590" y="937" width="95" height="95"><title>mongodb</title></image>
+  <image href="portfolio_Image/icons/elasticsearch.png" x="86" y="959" width="95" height="95"><title>elasticsearch</title></image>
+  <image href="portfolio_Image/icons/mysql.png" x="215" y="959" width="95" height="95"><title>mysql</title></image>
+  <image href="portfolio_Image/icons/aws-s3.png" x="495" y="959" width="95" height="95"><title>aws-s3</title></image>
+  <image href="portfolio_Image/icons/redis.png" x="997" y="959" width="95" height="95"><title>redis</title></image>
+</svg>
+</section>
+
+<!-- ===== 5. MY PAY 시스템 구성 ===== -->
+<section class="slide" aria-label="MY PAY 시스템 구성">
+<svg viewBox="0 0 1754 1240" role="img" aria-label="MY PAY 시스템 구성">
+  <use href="#bg"/>
+  <rect x="0" y="145" width="63" height="77" fill="var(--navy)"/>
+  <text class="title" x="118" y="222">(MY PAY) 시스템 구성</text>
+  <circle cx="790" cy="364" r="81" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid" x="790" y="364">클라이언트</text>
+  <path class="pk" d="M790,445 V533"/>
+  <rect x="742" y="466" width="96" height="36" fill="var(--bg)"/><text class="mid" x="790" y="484">1. 요청</text>
+  <rect x="672" y="551" width="235" height="53" rx="26.5" class="pill"/><text class="mid big" x="789.5" y="578">GateWay</text>
+  <path class="bl" d="M672,575 H323 V820"/><path class="bl" d="M672,586 H523 V820"/>
+  <path class="pk" d="M550,835 V729 H1146 V820"/>
+  <path class="pk" d="M550,778 H932 V823"/>
+  <path class="pk" d="M1166,835 V729 H1393 V820"/>
+  <rect x="268.0" y="686" width="100" height="38" fill="var(--bg)"/><text class="mid" x="318" y="705">2. 인증</text>
+  <rect x="473.0" y="686" width="100" height="38" fill="var(--bg)"/><text class="mid" x="523" y="705">3. 주문</text>
+  <rect x="785.0" y="712" width="120" height="38" fill="var(--bg)"/><text class="mid" x="845" y="731">5. 결제</text>
+  <rect x="653.0" y="759" width="176" height="38" fill="var(--bg)"/><text class="mid" x="741" y="778">4. 상품 검증</text>
+  <rect x="1220.0" y="712" width="120" height="38" fill="var(--bg)"/><text class="mid" x="1280" y="731">6. 알림</text>
+  <rect x="245" y="836" width="156" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid big" x="323.0" y="862">User</text><text class="mid" x="323.0" y="896">회원 인증</text>
+  <path class="pk nohead" d="M323,925 V946"/>
+  <image href="portfolio_Image/icons/nest.png" x="275" y="946" width="96" height="92"><title>nest</title></image>
+  <path class="pk" d="M323,1038 V1070"/>
+  <image href="portfolio_Image/icons/mysql.png" x="276" y="1086" width="95" height="95"><title>mysql</title></image>
+  <rect x="449" y="836" width="148" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid big" x="523.0" y="862">Order</text><text class="mid" x="523.0" y="896">주문</text>
+  <path class="pk nohead" d="M523,925 V946"/>
+  <image href="portfolio_Image/icons/nest.png" x="475" y="946" width="96" height="92"><title>nest</title></image>
+  <path class="pk" d="M523,1038 V1070"/>
+  <image href="portfolio_Image/icons/mongodb.png" x="475" y="1086" width="95" height="95"><title>mongodb</title></image>
+  <rect x="852" y="836" width="161" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid big" x="932.5" y="862">Product</text><text class="mid" x="932.5" y="896">상품</text>
+  <path class="pk nohead" d="M932,925 V946"/>
+  <image href="portfolio_Image/icons/nest.png" x="884" y="946" width="96" height="92"><title>nest</title></image>
+  <path class="pk" d="M932,1038 V1070"/>
+  <image href="portfolio_Image/icons/mysql.png" x="885" y="1086" width="95" height="95"><title>mysql</title></image>
+  <rect x="1060" y="836" width="170" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid big" x="1145.0" y="862">Payment</text><text class="mid" x="1145.0" y="896">결제</text>
+  <path class="pk nohead" d="M1145,925 V946"/>
+  <image href="portfolio_Image/icons/nest.png" x="1097" y="946" width="96" height="92"><title>nest</title></image>
+  <path class="pk" d="M1145,1038 V1070"/>
+  <image href="portfolio_Image/icons/mysql.png" x="1098" y="1086" width="95" height="95"><title>mysql</title></image>
+  <rect x="1278" y="836" width="231" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="mid big" x="1393.5" y="862">Notification</text><text class="mid" x="1393.5" y="896">알림</text>
+  <path class="pk nohead" d="M1393,925 V946"/>
+  <image href="portfolio_Image/icons/nest.png" x="1345" y="946" width="96" height="92"><title>nest</title></image>
+  <path class="pk" d="M1393,1038 V1070"/>
+  <image href="portfolio_Image/icons/mongodb.png" x="1346" y="1086" width="95" height="95"><title>mongodb</title></image>
+</svg>
+</section>
+
+<!-- ===== 6. 마무리 ===== -->
+<section class="slide" aria-label="마무리">
+<svg viewBox="0 0 1754 1240" role="img" aria-label="마무리">
+  <use href="#bg"/>
+  <image href="portfolio_Image/illust-growth.png" x="570" y="310" width="510" height="290"><title>성장 일러스트</title></image>
+  <text class="closing" x="877" y="732"><tspan fill="var(--navy)">성장</tspan>의 <tspan fill="var(--navy)">원동력</tspan>이 되겠습니다!</text>
+  <text class="thanks" x="877" y="975">Thank you for watching</text>
+</svg>
+</section>
+</main>
+</body>
+</html>
