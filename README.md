@@ -3,7 +3,6 @@
   <h2 style="margin: 0;">
       <a href="https://jung011.github.io/Career-Summary/" style="text-decoration: none; color: #26a7e1; font-size: 24px;">경력기술서 <img src="./portfolio_Image/image-7.png" alt="link icon" style="width: 20px; height: 20px; vertical-align: top; margin-left: 5px; margin-top: 6px;"></a>
   </h2>
-  <p style="margin: 10px 0 0 0; color: #666; font-size: 14px;">https://jung011.github.io/Career-Summary/</p>
 </div>
 
 ![Start Page](./portfolio_Image/image-0.jpg)
