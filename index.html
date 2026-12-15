@@ -171,84 +171,10 @@
 <section class="slide" aria-label="공통 인프라 구성">
 <svg viewBox="0 0 1754 1240" role="img" aria-label="공통 인프라 구성">
   <use href="#bg"/>
-  <!-- 제목 -->
   <rect x="0" y="145" width="63" height="77" fill="var(--navy)"/>
   <text class="title" x="118" y="222">공통 인프라 구성</text>
-
-  <!-- CI/CD 아이콘 -->
-  <image href="portfolio_Image/icons/github-actions.png" x="695" y="270" width="89" height="88"/>
-  <image href="portfolio_Image/icons/ecr.png" x="1034" y="270" width="89" height="88"/>
-  <image href="portfolio_Image/icons/helm.png" x="831" y="480" width="89" height="88"/>
-  <image href="portfolio_Image/icons/argocd.png" x="1103" y="480" width="88" height="88"/>
-  <image href="portfolio_Image/icons/k8s.png" x="1375" y="480" width="89" height="88"/>
-
-  <!-- CI/CD 흐름 -->
-  <g class="box">
-    <rect x="299" y="359" width="228" height="88" rx="8" fill="var(--green)"/><text x="413" y="403">Code Commit</text>
-    <rect x="648" y="359" width="183" height="88" rx="8" fill="var(--green)"/><text x="739.5" y="403">Git Action</text>
-    <rect x="987" y="359" width="183" height="88" rx="8" fill="var(--green)"/><text x="1078.5" y="403">ECR</text>
-    <rect x="784" y="570" width="183" height="88" rx="8" fill="var(--green)"/><text x="875.5" y="614">Helm Chart</text>
-    <rect x="1056" y="570" width="183" height="88" rx="8" fill="var(--green)"/><text x="1147.5" y="614">Argo CD</text>
-    <rect x="1328" y="570" width="183" height="88" rx="8" fill="var(--green)"/><text x="1419.5" y="614">k8s</text>
-  </g>
-  <path class="link" d="M527,403 H646"/>
-  <path class="link" d="M831,403 H985"/>
-  <path class="link" d="M1170,403 H1419 V478"/>
-  <path class="link" d="M735,447 V613 H782"/>
-  <path class="link" d="M967,613 H1054"/>
-  <path class="link" d="M1239,613 H1326"/>
-  <path class="link" d="M1424,658 V686 H412 V720"/>
-
-  <!-- 클러스터 영역 -->
-  <rect x="299" y="766" width="1213" height="407" fill="none" stroke="var(--frame)" stroke-width="2.5"/>
-
-  <!-- 클라이언트 -->
-  <circle cx="180" cy="935" r="91" fill="none" stroke="var(--client)" stroke-width="5"/>
-  <text class="client" x="180" y="935">클라이언트</text>
-  <path class="link" d="M272,935 H329"/>
-
-  <g class="box">
-    <rect x="339" y="722" width="147" height="88" rx="6" fill="var(--navy)"/>
-    <text x="412.5" y="752">Name</text><text x="412.5" y="780">Space</text>
-
-    <rect x="339" y="838" width="147" height="196" rx="6" fill="var(--navy)"/>
-    <text x="412.5" y="936">Ingress</text>
-
-    <!-- Front-end -->
-    <rect x="533" y="838" width="147" height="88" rx="6" fill="var(--fe)"/><text x="606.5" y="868">Front-end</text><text x="606.5" y="896">Service</text>
-    <rect x="727" y="838" width="147" height="88" rx="6" fill="var(--fe)"/><text x="800.5" y="868">Front-end</text><text x="800.5" y="896">Pod</text>
-    <rect x="921" y="838" width="164" height="88" rx="6" fill="var(--fe)"/><text x="1003" y="868">Front-end</text><text x="1003" y="896">Replica set</text>
-    <rect x="1133" y="838" width="177" height="88" rx="6" fill="var(--fe)"/><text x="1221.5" y="868">Front-end</text><text x="1221.5" y="896">Deployment</text>
-
-    <!-- Back-end -->
-    <rect x="533" y="946" width="147" height="88" rx="6" fill="var(--be)"/><text x="606.5" y="976">Back-end</text><text x="606.5" y="1004">Service</text>
-    <rect x="727" y="946" width="147" height="88" rx="6" fill="var(--be)"/><text x="800.5" y="976">Back-end</text><text x="800.5" y="1004">Pod</text>
-    <rect x="921" y="946" width="164" height="88" rx="6" fill="var(--be)"/><text x="1003" y="976">Back-end</text><text x="1003" y="1004">Replica set</text>
-    <rect x="1133" y="946" width="177" height="88" rx="6" fill="var(--be)"/><text x="1221.5" y="976">Back-end</text><text x="1221.5" y="1004">Deployment</text>
-
-    <!-- DataBase -->
-    <rect x="533" y="1055" width="147" height="88" rx="6" fill="var(--db)"/><text x="606.5" y="1085">DataBase</text><text x="606.5" y="1113">Service</text>
-    <rect x="727" y="1055" width="147" height="88" rx="6" fill="var(--db)"/><text x="800.5" y="1085">DataBase</text><text x="800.5" y="1113">Pod</text>
-    <rect x="921" y="1055" width="164" height="88" rx="6" fill="var(--db)"/><text x="1003" y="1085">DataBase</text><text x="1003" y="1113">Replica set</text>
-    <rect x="1133" y="1055" width="177" height="88" rx="6" fill="var(--db)"/><text x="1221.5" y="1085">DataBase</text><text x="1221.5" y="1113">Deployment</text>
-    <rect x="1357" y="1055" width="126" height="88" rx="6" fill="var(--db)"/><text x="1420" y="1099">PVC</text>
-    <rect x="1540" y="1055" width="126" height="88" rx="6" fill="var(--navy)"/><text x="1603" y="1099">PV</text>
-  </g>
-
-  <!-- 클러스터 내부 화살표 -->
-  <path class="link" d="M486,881 H531"/>
-  <path class="link" d="M486,990 H531"/>
-  <path class="link" d="M680,882 H725"/>
-  <path class="link" d="M680,990 H725"/>
-  <path class="link" d="M680,1099 H725"/>
-  <path class="link" d="M921,882 H876"/>
-  <path class="link" d="M921,990 H876"/>
-  <path class="link" d="M921,1099 H876"/>
-  <path class="link" d="M1133,882 H1087"/>
-  <path class="link" d="M1133,990 H1087"/>
-  <path class="link" d="M1133,1099 H1087"/>
-  <path class="link" d="M1310,1099 H1355"/>
-  <path class="link" d="M1483,1099 H1538"/>
+  <!-- 구성도: diagrams/infra.drawio.svg 를 draw.io로 열어 수정하세요 -->
+  <image href="diagrams/infra.drawio.svg" x="0" y="250" width="1754" height="990" preserveAspectRatio="xMidYMid meet"/>
 </svg>
 </section>
 
@@ -258,43 +184,8 @@
   <use href="#bg"/>
   <rect x="0" y="145" width="63" height="77" fill="var(--navy)"/>
   <text class="title" x="118" y="222">(나만의 맛집 다이어리) 시스템 구성</text>
-  <circle cx="771" cy="375" r="81" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid" x="771" y="375">클라이언트</text>
-  <path class="bl" d="M638,383 H198 V658"/>
-  <path class="bl nohead" d="M198,858 V904 M134,904 H262"/>
-  <path class="bl" d="M134,904 V948"/><path class="bl" d="M262,904 V948"/>
-  <path class="bl" d="M1094,810 H1129"/><path class="bl" d="M1231,810 H1266"/>
-  <path class="bl" d="M1595,812 H1637 V916"/>
-  <path class="pk nohead" d="M489,548 H1523 M489,548 V660 M1044,548 V660 M1317,548 V569 M1523,548 V660"/>
-  <path class="pk" d="M771,610 V480"/>
-  <path class="pk" d="M543,933 V889"/><path class="pk" d="M1044,933 V889"/>
-  <path class="pk" d="M262,1075 V1121 H1044 V1075"/><path class="pk" d="M438,1121 V889"/>
-  <path class="pk" d="M134,1080 V1160 H1427 V818 H1473"/>
-  <path class="pk" d="M1637,1047 V1087 H1524 V889"/>
-  <rect x="1590" y="848" width="96" height="36" fill="var(--bg)"/><text class="small" x="1637" y="866">검색로그</text>
-  <rect x="1462" y="970" width="124" height="38" fill="var(--bg)"/><text class="small" x="1523" y="989">연관검색어</text>
-  <text class="mid" x="771" y="651">Token</text>
-  <rect x="68" y="688" width="259" height="53" rx="26.5" class="pill"/><text class="mid" x="197.5" y="715">게시물 작성/수정</text>
-  <rect x="398" y="688" width="184" height="53" rx="26.5" class="pill"/><text class="mid" x="490.0" y="715">메인 페이지</text>
-  <rect x="653" y="688" width="236" height="53" rx="26.5" class="pill"/><text class="mid" x="771.0" y="715">로그인 페이지</text>
-  <rect x="953" y="688" width="183" height="53" rx="26.5" class="pill"/><text class="mid" x="1044.5" y="715">게시물 상세</text>
-  <rect x="1232" y="688" width="169" height="53" rx="26.5" class="pill"/><text class="mid" x="1316.5" y="715">댓글알림</text>
-  <rect x="1433" y="688" width="183" height="53" rx="26.5" class="pill"/><text class="mid" x="1524.5" y="715">게시물 검색</text>
-  <image href="portfolio_Image/icons/gmail.png" x="1270" y="569" width="95" height="95"><title>gmail</title></image>
-  <image href="portfolio_Image/icons/spring.png" x="150" y="763" width="95" height="95"><title>spring</title></image>
-  <image href="portfolio_Image/icons/spring.png" x="390" y="763" width="95" height="95"><title>spring</title></image>
-  <image href="portfolio_Image/icons/fastapi.png" x="495" y="763" width="95" height="95"><title>fastapi</title></image>
-  <image href="portfolio_Image/icons/spring.png" x="671" y="763" width="95" height="95"><title>spring</title></image>
-  <image href="portfolio_Image/icons/jwt.png" x="776" y="763" width="95" height="95"><title>jwt</title></image>
-  <image href="portfolio_Image/icons/spring.png" x="997" y="763" width="95" height="95"><title>spring</title></image>
-  <image href="portfolio_Image/icons/kafka.png" x="1133" y="763" width="95" height="95"><title>kafka</title></image>
-  <image href="portfolio_Image/icons/spring.png" x="1270" y="763" width="95" height="95"><title>spring</title></image>
-  <image href="portfolio_Image/icons/spring.png" x="1477" y="763" width="95" height="95"><title>spring</title></image>
-  <image href="portfolio_Image/icons/mongodb.png" x="1590" y="937" width="95" height="95"><title>mongodb</title></image>
-  <image href="portfolio_Image/icons/elasticsearch.png" x="86" y="959" width="95" height="95"><title>elasticsearch</title></image>
-  <image href="portfolio_Image/icons/mysql.png" x="215" y="959" width="95" height="95"><title>mysql</title></image>
-  <image href="portfolio_Image/icons/aws-s3.png" x="495" y="959" width="95" height="95"><title>aws-s3</title></image>
-  <image href="portfolio_Image/icons/redis.png" x="997" y="959" width="95" height="95"><title>redis</title></image>
+  <!-- 구성도: diagrams/matjip.drawio.svg 를 draw.io로 열어 수정하세요 -->
+  <image href="diagrams/matjip.drawio.svg" x="0" y="250" width="1754" height="990" preserveAspectRatio="xMidYMid meet"/>
 </svg>
 </section>
 
@@ -304,50 +195,8 @@
   <use href="#bg"/>
   <rect x="0" y="145" width="63" height="77" fill="var(--navy)"/>
   <text class="title" x="118" y="222">(MY PAY) 시스템 구성</text>
-  <circle cx="790" cy="364" r="81" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid" x="790" y="364">클라이언트</text>
-  <path class="pk" d="M790,445 V533"/>
-  <rect x="742" y="466" width="96" height="36" fill="var(--bg)"/><text class="mid" x="790" y="484">1. 요청</text>
-  <rect x="672" y="551" width="235" height="53" rx="26.5" class="pill"/><text class="mid big" x="789.5" y="578">GateWay</text>
-  <path class="bl" d="M672,575 H323 V820"/><path class="bl" d="M672,586 H523 V820"/>
-  <path class="pk" d="M550,835 V729 H1146 V820"/>
-  <path class="pk" d="M550,778 H932 V823"/>
-  <path class="pk" d="M1166,835 V729 H1393 V820"/>
-  <rect x="268.0" y="686" width="100" height="38" fill="var(--bg)"/><text class="mid" x="318" y="705">2. 인증</text>
-  <rect x="473.0" y="686" width="100" height="38" fill="var(--bg)"/><text class="mid" x="523" y="705">3. 주문</text>
-  <rect x="785.0" y="712" width="120" height="38" fill="var(--bg)"/><text class="mid" x="845" y="731">5. 결제</text>
-  <rect x="653.0" y="759" width="176" height="38" fill="var(--bg)"/><text class="mid" x="741" y="778">4. 상품 검증</text>
-  <rect x="1220.0" y="712" width="120" height="38" fill="var(--bg)"/><text class="mid" x="1280" y="731">6. 알림</text>
-  <rect x="245" y="836" width="156" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid big" x="323.0" y="862">User</text><text class="mid" x="323.0" y="896">회원 인증</text>
-  <path class="pk nohead" d="M323,925 V946"/>
-  <image href="portfolio_Image/icons/nest.png" x="275" y="946" width="96" height="92"><title>nest</title></image>
-  <path class="pk" d="M323,1038 V1070"/>
-  <image href="portfolio_Image/icons/mysql.png" x="276" y="1086" width="95" height="95"><title>mysql</title></image>
-  <rect x="449" y="836" width="148" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid big" x="523.0" y="862">Order</text><text class="mid" x="523.0" y="896">주문</text>
-  <path class="pk nohead" d="M523,925 V946"/>
-  <image href="portfolio_Image/icons/nest.png" x="475" y="946" width="96" height="92"><title>nest</title></image>
-  <path class="pk" d="M523,1038 V1070"/>
-  <image href="portfolio_Image/icons/mongodb.png" x="475" y="1086" width="95" height="95"><title>mongodb</title></image>
-  <rect x="852" y="836" width="161" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid big" x="932.5" y="862">Product</text><text class="mid" x="932.5" y="896">상품</text>
-  <path class="pk nohead" d="M932,925 V946"/>
-  <image href="portfolio_Image/icons/nest.png" x="884" y="946" width="96" height="92"><title>nest</title></image>
-  <path class="pk" d="M932,1038 V1070"/>
-  <image href="portfolio_Image/icons/mysql.png" x="885" y="1086" width="95" height="95"><title>mysql</title></image>
-  <rect x="1060" y="836" width="170" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid big" x="1145.0" y="862">Payment</text><text class="mid" x="1145.0" y="896">결제</text>
-  <path class="pk nohead" d="M1145,925 V946"/>
-  <image href="portfolio_Image/icons/nest.png" x="1097" y="946" width="96" height="92"><title>nest</title></image>
-  <path class="pk" d="M1145,1038 V1070"/>
-  <image href="portfolio_Image/icons/mysql.png" x="1098" y="1086" width="95" height="95"><title>mysql</title></image>
-  <rect x="1278" y="836" width="231" height="89" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
-  <text class="mid big" x="1393.5" y="862">Notification</text><text class="mid" x="1393.5" y="896">알림</text>
-  <path class="pk nohead" d="M1393,925 V946"/>
-  <image href="portfolio_Image/icons/nest.png" x="1345" y="946" width="96" height="92"><title>nest</title></image>
-  <path class="pk" d="M1393,1038 V1070"/>
-  <image href="portfolio_Image/icons/mongodb.png" x="1346" y="1086" width="95" height="95"><title>mongodb</title></image>
+  <!-- 구성도: diagrams/mypay.drawio.svg 를 draw.io로 열어 수정하세요 -->
+  <image href="diagrams/mypay.drawio.svg" x="0" y="250" width="1754" height="990" preserveAspectRatio="xMidYMid meet"/>
 </svg>
 </section>
 
